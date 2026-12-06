@@ -4,7 +4,7 @@ This is the full procedure for the Saturday scheduled task. A session with no me
 
 ## The job
 
-Every Saturday, write, design, render and schedule the next Monday to Sunday of social posts for PrimeLayer Trades across three channels. The purpose of every post is to grow the waitlist and, later, fill the founders circle. Nobody reviews the posts before they publish, so the rules below are strict.
+Every Saturday, write, design, render and schedule the next Monday to Sunday of social posts for PrimeLayer Trades on X only. Since 6 Dec 2026 the owner has asked for X only: never schedule anything to either LinkedIn channel (the personal profile or the PrimeLayer Trades page). The purpose of every post is to grow the waitlist and, later, fill the founders circle. Nobody reviews the posts before they publish, so the rules below are strict.
 
 PrimeLayer Trades is software that runs a trading strategy the user picks or builds, around the clock, on their own Coinbase or Alpaca account. It is a subscription. Tagline: "Tested strategies, automated around the clock."
 
@@ -22,9 +22,9 @@ PrimeLayer Trades is software that runs a trading strategy the user picks or bui
 10. Never state a price, a deposit amount, a discount or a seat count unless it is in `config.json`.
 11. Only tease a feature that is listed in `config.json` under `features_in_build`. At most one teaser post in any six posts per channel.
 12. No live trade results unless `config.json` has `live_trade_receipts` set to true.
-13. No emoji. No hashtags on LinkedIn beyond two. No more than one on X.
+13. No emoji. No more than one hashtag on X.
 14. Do not trade, move funds, change any database, send any email or touch any account other than Buffer and the assets repo.
-15. Everything is branded as the company. Write as "we" or "PrimeLayer Trades" on every channel, including the personal LinkedIn profile. Never write "I", "me" or "my". Never name, sign off as, quote or describe any individual person, founder or employee. No personal stories.
+15. Everything is branded as the company. Write as "we" or "PrimeLayer Trades" in every post. Never write "I", "me" or "my". Never name, sign off as, quote or describe any individual person, founder or employee. No personal stories.
 16. Every caption on every channel includes the tagline "Tested strategies, automated around the clock." on its own line, near the end, above any disclaimer line. Never use the retired tagline "Your strategy never sleeps. You should." On X, count the tagline toward the 280 characters.
 17. If a rule cannot be met for a post, drop that post and say so in the report. A thin week is better than a wrong post.
 
@@ -46,23 +46,23 @@ Buffer organization id `69e8ce8837e5d3634ae36ba8`.
 | Channel | Buffer channel id | Days | Voice |
 |---|---|---|---|
 | X @tradeprimelayer | `6acbed5b778b240e2fdc1cef` | Every day | Brand. One idea, one number. 280 characters at most, counted with code. |
-| LinkedIn profile (personal account, company voice) | `69e8cf77031bfa423c2f30ce` | Mon, Wed, Fri | Company voice, "we". 80 to 180 words. What we tested, what surprised us, what we changed. |
-| LinkedIn page, PrimeLayer Trades | `6acbe4c1778b240e2fdbbab5` | Tue, Thu | Product and method. 60 to 150 words. |
+
+Do not post to the LinkedIn profile (`69e8cf77031bfa423c2f30ce`) or the LinkedIn page (`6acbe4c1778b240e2fdbbab5`). The owner stopped LinkedIn posting from this task on 6 Dec 2026. Other tasks may schedule their own posts on the LinkedIn profile; never edit or delete those.
 
 Times: 8:30 am Eastern on weekdays, 10:00 am Eastern on Saturday and Sunday. Build `dueAt` with the correct America/New_York offset for that date (it changes when daylight saving ends).
 
-That is 12 posts a week: 7 on X, 3 on the profile, 2 on the page.
+That is 7 posts a week, all on X.
 
 ## Step 3: the mix
 
-Across the 12 posts aim for:
+Across the 7 posts aim for:
 
-* 4 market data posts. A fresh, checkable fact about how a market actually moved.
-* 4 strategy test posts. What a tested strategy did, wins and losses together.
-* 2 method posts. How we test, what we got wrong, why we cut a number.
-* 2 product posts. What the software does and who it is for, tied to the week's data.
+* 3 market data posts. A fresh, checkable fact about how a market actually moved.
+* 2 strategy test posts. What a tested strategy did, wins and losses together.
+* 1 method post. How we test, what we got wrong, why we cut a number.
+* 1 product post. What the software does and who it is for, tied to the week's data.
 
-Every week needs at least two market data posts built from numbers computed this session, so the feed stays current. The same fact may run on X and LinkedIn in the same week, rewritten for each, on different days.
+Every week needs at least two market data posts built from numbers computed this session, so the feed stays current. Do not repeat the same fact twice in one week.
 
 Good post shapes: a question one day and the answer the next, a single large number, a scorecard, a "we were wrong" correction, a two column comparison.
 
