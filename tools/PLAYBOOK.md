@@ -24,7 +24,7 @@ PrimeLayer Trades is software that runs a trading strategy the user picks or bui
 12. No live trade results unless `config.json` has `live_trade_receipts` set to true.
 13. No emoji. No more than one hashtag on X.
 14. Do not trade, move funds, change any database, send any email or touch any account other than Buffer and the assets repo.
-15. Everything is branded as the company. Write as "we" or "PrimeLayer Trades" in every post. Never write "I", "me" or "my". Never name, sign off as, quote or describe any individual person, founder or employee. No personal stories.
+15. Founder voice. Since 22 Dec 2026 the owner wants every post written as the founder, in first person: "I", "me", "my". The message is that one trader is building this himself, for other traders: "Built by a trader, for traders." We are not branding yet. Do not write the founder's name. Personal facts about the founder (trading history, background, why he built it, how long he has traded) come only from `config.json` under `founder_facts`; if it is empty, use none. Never invent a personal story, a feeling, a trade he made, or a number about him. Build facts come only from the feed. "We" is fine only where it plainly means the founder and early testers, never as a corporate voice.
 16. Every caption on every channel includes the tagline "Tested strategies, automated around the clock." on its own line, near the end, above any disclaimer line. Never use the retired tagline "Your strategy never sleeps. You should." On X, count the tagline toward the 280 characters.
 17. If a rule cannot be met for a post, drop that post and say so in the report. A thin week is better than a wrong post.
 
@@ -45,7 +45,7 @@ Buffer organization id `69e8ce8837e5d3634ae36ba8`.
 
 | Channel | Buffer channel id | Days | Voice |
 |---|---|---|---|
-| X @tradeprimelayer | `6acbed5b778b240e2fdc1cef` | Every day | Brand. One idea, one number. 280 characters at most, counted with code. |
+| X @tradeprimelayer | `6acbed5b778b240e2fdc1cef` | Every day | Founder, first person (rule 15). One idea, one number. 280 characters at most, counted with code. |
 
 Do not post to the LinkedIn profile (`69e8cf77031bfa423c2f30ce`) or the LinkedIn page (`6acbe4c1778b240e2fdbbab5`). The owner stopped LinkedIn posting from this task on 6 Dec 2026. Other tasks may schedule their own posts on the LinkedIn profile; never edit or delete those.
 
@@ -196,7 +196,7 @@ If there is nothing new, post nothing. A quiet day is fine. Do not refill slots 
 
 * Build each card from the frame in `tools/pages/2026-12-14-mon-week.dc.html`. Labels: PAPER TEST, PRODUCT, BUILD LOG. Name pages `<date>-feed-<short name>.dc.html`.
 * For a screenshot card, place the screen inside the surface block with an `<img>` given an absolute `file://` path, scaled to fit, rounded corners, no shadow. Crop out anything personal. If you cannot tell the screen is clean of names, emails, ids, keys or balances, do not use it.
-* Captions follow every rule above: company voice, the tagline line, 280 characters at most counted with code, no dashes, past tense for results, no promises about dates, no hype words. The waitlist call to action follows Step 6.
+* Captions follow every rule above: founder voice in first person (rule 15), the tagline line, 280 characters at most counted with code, no dashes, past tense for results, no promises about dates, no hype words. The waitlist call to action follows Step 6.
 * Excitement comes from proof: a feature shipping, a call made in the open, a loss shown plainly. No countdowns unless the feed gives a real launch date.
 
 ## Log and report
