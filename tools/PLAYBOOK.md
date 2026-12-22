@@ -47,7 +47,7 @@ Buffer organization id `69e8ce8837e5d3634ae36ba8`.
 |---|---|---|---|
 | X @tradeprimelayer | `6acbed5b778b240e2fdc1cef` | Every day | Founder, first person (rule 15). One idea, one number. 280 characters at most, counted with code. |
 
-Do not post to the LinkedIn profile (`69e8cf77031bfa423c2f30ce`) or the LinkedIn page (`6acbe4c1778b240e2fdbbab5`). The owner stopped LinkedIn posting from this task on 6 Dec 2026. Other tasks may schedule their own posts on the LinkedIn profile; never edit or delete those.
+The Saturday task never posts to LinkedIn. Only the daily task posts there, to the founder profile `69e8cf77031bfa423c2f30ce`, as described in "LinkedIn, founder profile" at the end. Never post to the LinkedIn page (`6acbe4c1778b240e2fdbbab5`). Another task posts its own content on the profile; never edit or delete those posts.
 
 Times: 8:30 am Eastern on weekdays, 10:00 am Eastern on Saturday and Sunday. Build `dueAt` with the correct America/New_York offset for that date (it changes when daylight saving ends).
 
