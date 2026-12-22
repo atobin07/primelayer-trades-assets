@@ -4,7 +4,7 @@ This is the full procedure for the Saturday scheduled task. A session with no me
 
 ## The job
 
-Every Saturday, write, design, render and schedule the next Monday to Sunday of social posts for PrimeLayer Trades on X only. Since 6 Dec 2026 the owner has asked for X only: never schedule anything to either LinkedIn channel (the personal profile or the PrimeLayer Trades page). The purpose of every post is to grow the waitlist and, later, fill the founders circle. Nobody reviews the posts before they publish, so the rules below are strict.
+Every Saturday, write, design, render and schedule the next Monday to Sunday of social posts for PrimeLayer Trades on X only. The Saturday task schedules X only. Since 22 Dec 2026 the daily task also posts once a weekday to the founder's LinkedIn profile (see "LinkedIn, founder profile" at the end). Nothing ever goes to the PrimeLayer Trades LinkedIn page. The purpose of every post is to grow the waitlist and, later, fill the founders circle. Nobody reviews the posts before they publish, so the rules below are strict.
 
 PrimeLayer Trades is software that runs a trading strategy the user picks or builds, around the clock, on their own Coinbase or Alpaca account. It is a subscription. Tagline: "Tested strategies, automated around the clock."
 
@@ -202,3 +202,14 @@ If there is nothing new, post nothing. A quiet day is fine. Do not refill slots 
 ## Log and report
 
 Append each run to `tools/weeks/feed-<YYYY-MM>.md`: date, what was new in the feed, what was posted with captions and Buffer ids, what was skipped and why. Commit page sources, PNGs, `posted.json` and the log, push, wait 90 seconds, then create the posts. If nothing was posted, still log the run.
+
+## LinkedIn, founder profile (daily task only)
+
+Added 22 Dec 2026: the owner wants the posts on LinkedIn again, on his personal profile, one a weekday, in his first person voice (rule 15).
+
+* Channel: LinkedIn profile `69e8cf77031bfa423c2f30ce`. Never the PrimeLayer Trades page `6acbe4c1778b240e2fdbbab5`.
+* This profile is shared with another task that posts PrimeLayer Solutions content (Claude and Grok explainers) on Tuesday and Thursday at 8:47 am Eastern. Never edit, delete or count those posts. Do not mention PrimeLayer Solutions.
+* Slot: one post per weekday. 8:30 am Eastern on Monday, Wednesday and Friday; 12:30 pm Eastern on Tuesday and Thursday, so it does not stack on the 8:47 post. No weekend posts. Never on 24 Dec, 25 Dec, 31 Dec or 1 Jan. Call `list_posts` for the profile for today first; if a PrimeLayer Trades post already exists today, skip.
+* What to post: the strongest new feed item of the day in the playbook's priority order. If the feed has nothing new, adapt that day's 8:30 am X post (same facts, same image) into a LinkedIn version. If neither exists, post nothing.
+* Format: 600 to 1,300 characters. A first line that works on its own, short paragraphs, the facts with their labels and dates, then one plain sentence on what it means for a trader who runs rules, then one easy question for comments. The tagline line near the end, above any disclaimer. At most 3 hashtags at the end. Reuse the X card image, 1080 by 1350. Every hard rule applies: founder voice, no dashes, BACKTEST and PAPER TEST labels and disclaimers, no promises, no invented facts, call to action per Step 6.
+* Log each LinkedIn post in the feed log and `tools/feed/posted.json` with kind "linkedin".
