@@ -211,5 +211,32 @@ Added 22 Dec 2026: the owner wants the posts on LinkedIn again, on his personal 
 * This profile is shared with another task that posts PrimeLayer Solutions content (Claude and Grok explainers) on Tuesday and Thursday at 8:47 am Eastern. Never edit, delete or count those posts. Do not mention PrimeLayer Solutions.
 * Slot: one post per weekday. 8:30 am Eastern on Monday, Wednesday and Friday; 12:30 pm Eastern on Tuesday and Thursday, so it does not stack on the 8:47 post. No weekend posts. Never on 24 Dec, 25 Dec, 31 Dec or 1 Jan. Call `list_posts` for the profile for today first; if a PrimeLayer Trades post already exists today, skip.
 * What to post: the strongest new feed item of the day in the playbook's priority order. If the feed has nothing new, adapt that day's 8:30 am X post (same facts, same image) into a LinkedIn version. If neither exists, post nothing.
-* Format: 600 to 1,300 characters. A first line that works on its own, short paragraphs, the facts with their labels and dates, then one plain sentence on what it means for a trader who runs rules, then one easy question for comments. The tagline line near the end, above any disclaimer. At most 3 hashtags at the end. Reuse the X card image, 1080 by 1350. Every hard rule applies: founder voice, no dashes, BACKTEST and PAPER TEST labels and disclaimers, no promises, no invented facts, call to action per Step 6.
+* Format: 600 to 1,300 characters. A first line that works on its own, short paragraphs, the facts with their labels and dates, then one plain sentence on what it means for a trader who runs rules, then the closing engagement hook (see "LinkedIn engagement hook" below). The tagline line near the end, above any disclaimer. At most 3 hashtags at the end. Reuse the X card image, 1080 by 1350. Every hard rule applies: founder voice, no dashes, BACKTEST and PAPER TEST labels and disclaimers, no promises, no invented facts, call to action per Step 6.
 * Log each LinkedIn post in the feed log and `tools/feed/posted.json` with kind "linkedin".
+
+## LinkedIn engagement hook
+
+Added 23 Dec 2026: the owner wants LinkedIn readers talking in the comments, not only joining the waitlist quietly. Every LinkedIn post ends with one question, asked as the founder, inviting traders to help shape what he is building. It goes after the takeaway and before the tagline line.
+
+Rules for the question:
+
+* One question, one or two short lines, easy to answer from experience in a sentence. Tie it to the post's topic when you can.
+* Ask, never promise. Do not say or imply a broker, feature or strategy will be added because people asked. Write "Help me decide", "Tell me what you would want", not "Vote and I will build it".
+* Never ask anyone to share account size, balances, profits, losses in money, or personal details. Never ask for a DM to sell anything.
+* No engagement bait: no "comment YES", "type 1 below", "tag 3 friends", giveaways, prizes or anything for commenting.
+* Never ask people to predict prices or say what they will buy.
+* Rotate the type. Read `tools/feed/posted.json` (kind "linkedin") and do not use the same type twice in a row or the same question within 14 days. Log the question type with each LinkedIn post.
+
+Question types, with examples to adapt (write a fresh one each time):
+
+1. Platforms: "I run on Coinbase and Alpaca today. Which broker or exchange do you actually trade on?" / "Crypto, stocks, or both? Where do you want a strategy running?"
+2. Strategies: "What is the one rule you trust most: a breakout, a trend filter, a stop?" / "Do you buy dips or follow trends? Which has cost you more?"
+3. Product: "If a bot ran your strategy overnight, what is the first thing you would want to see when you woke up?" / "What would make you trust automation with a real account?"
+4. Pain: "What is the trade you missed because you were asleep, at work or away from the screen?" / "How many hours a week do you spend watching charts?"
+5. Risk: "What is your hard rule for when a strategy gets switched off?" / "Daily loss limit or a kill switch: which matters more to you?"
+6. Proof: "When someone shows you a backtest, what is the first thing you check?" / "Would you want your record public, wins and losses, or private?"
+7. Build choice (only for features listed as in build or planned in the feed or config): "I am building X next. What should it do first?"
+
+On X, a post may end with a short question instead of the follow ask when it fits in 280 characters, using the same rules.
+
+The owner replies to comments himself. Keep the questions to things he can answer honestly.
