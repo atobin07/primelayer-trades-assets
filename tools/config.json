@@ -10,5 +10,7 @@
   },
   "features_in_build": [],
   "live_trade_receipts": false,
-  "founder_facts": []
+  "founder_facts": [],
+  "waitlist_url_planned": "https://primelayertrades.com/waitlist",
+  "waitlist_url_note": "Planned only. Do not use waitlist_url_planned in any post. The owner will say when the page is ready; then copy it into waitlist_url."
 }
