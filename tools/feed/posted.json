@@ -1,5 +1,6 @@
 [
   {"key": "linkedin-2026-12-23-wed-two-thursdays", "kind": "linkedin", "posted_at": "2026-12-23T08:30:00-05:00", "buffer_id": "6b2bb68b19dbaca213c618e6", "question_type": "strategies"},
   {"key": "linkedin-2026-12-28-mon-week", "kind": "linkedin", "posted_at": "2026-12-28T08:30:00-05:00", "buffer_id": "6b324e000ccd8b28dfb50ebe", "question_type": "platforms"},
-  {"key": "linkedin-2026-12-29-tue-chandelier-years", "kind": "linkedin", "posted_at": "2026-12-29T12:30:00-05:00", "buffer_id": "6b339fdbbb8c936338130406", "question_type": "risk"}
+  {"key": "linkedin-2026-12-29-tue-chandelier-years", "kind": "linkedin", "posted_at": "2026-12-29T12:30:00-05:00", "buffer_id": "6b339fdbbb8c936338130406", "question_type": "risk"},
+  {"key": "linkedin-2026-12-30-wed-five-sessions", "kind": "linkedin", "posted_at": "2026-12-30T08:30:00-05:00", "buffer_id": "pending", "question_type": "proof"}
 ]
